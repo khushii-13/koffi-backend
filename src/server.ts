@@ -12,11 +12,11 @@ class Server {
     this.port = process.env.PORT || '8000';
   }
   start(): void {
-    this.appObj.app.listen(this.port,()=>{
-        console.log(`Server is running on http://${this.host}:${this.port}`);
+    this.appObj.app.listen(this.port, () => {
+      console.log(`Server is running on http://${this.host}:${this.port}`);
     });
   }
 }
 
-const server= new Server();
+const server = new Server();
 server.start();
